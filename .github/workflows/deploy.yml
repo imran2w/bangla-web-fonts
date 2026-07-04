@@ -16,4 +16,4 @@ jobs:
         SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
         SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
         # Optional: If GitHub repo name matches WP slug
-        # SLUG: salat-times
+        # SLUG: bangla-web-fonts
