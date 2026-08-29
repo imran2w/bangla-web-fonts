@@ -2,7 +2,7 @@ name: Update Readme on WordPress.org
 
 on:
   push:
-    branches: [ "master" ] # master or main, depending on your default branch
+    branches: [ "main" ] # master or main, depending on your default branch
     paths:
       - 'readme.txt'
 
