@@ -32,6 +32,7 @@ Embeds Bangla web fonts in your site for a beautiful view of Bangla text. This p
 
 = 1.4 =
 * Ongoing improvements.
+* Compatible with WP 7.1
 
 = 1.0 - 1.3 =
 * Initial release.
