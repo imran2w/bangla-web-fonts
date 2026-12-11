@@ -1,0 +1,9 @@
+/* Mukti Narrow (Version 0.95 March 10, 2004), GNU GPL (see LICENSE.txt). Converted to WOFF2, otherwise unmodified. */
+
+@font-face {
+	font-family: 'Mukti Narrow';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('mukti-narrow.woff2') format('woff2');
+}

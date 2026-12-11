@@ -1,0 +1,8 @@
+SolaimanLipi
+Copyright (c) Ekushey (http://www.ekushey.org)
+
+From the font's own metadata:
+"This Font Software is licensed under the SIL Open Font License, Version 1.0.
+No modification of the license is permitted, only verbatim copy is allowed."
+
+The license and FAQ are available at: https://openfontlicense.org

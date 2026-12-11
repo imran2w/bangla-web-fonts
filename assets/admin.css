@@ -1,0 +1,69 @@
+/* Bangla Web Fonts: settings page. */
+
+.bwf-wrap { --bwf-accent: var(--wp-admin-theme-color, #2271b1); }
+.bwf-intro { margin: 4px 0 16px; font-size: 14px; color: #50575e; }
+
+/* Two columns: settings left, info boxes right; stacked on narrow screens. */
+.bwf-layout { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 24px; align-items: start; }
+.bwf-sidebar .postbox { margin-bottom: 20px; min-width: 0; }
+.bwf-box-title { margin: 0; padding: 10px 12px; font-size: 14px; line-height: 1.4; border-bottom: 1px solid #c3c4c7; }
+@media (max-width: 1100px) {
+    .bwf-layout { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Live preview */
+.bwf-panel { background: #fff; border: 1px solid #c3c4c7; border-radius: 6px; box-shadow: 0 1px 1px rgba(0, 0, 0, .04); }
+.bwf-preview { position: sticky; top: 46px; z-index: 5; margin-bottom: 20px; overflow: hidden; }
+.bwf-preview-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px 16px; background: #f6f7f7; border-bottom: 1px solid #dcdcde; }
+.bwf-preview-text-label, .bwf-size-label { font-weight: 600; }
+.bwf-sample-input { flex: 1 1 260px; min-width: 0; }
+.bwf-size-label output { font-weight: 400; color: #50575e; display: inline-block; min-width: 3.5em; }
+.bwf-preview-stage { --bwf-preview-size: 20px; padding: 16px 20px 4px; }
+.bwf-preview-heading { font-size: calc(var(--bwf-preview-size) * 1.6); font-weight: 700; line-height: 1.4; color: #1d2327; }
+.bwf-preview-body { margin: 8px 0 0; font-size: var(--bwf-preview-size); line-height: 1.7; color: #1d2327; overflow-wrap: anywhere; }
+.bwf-preview-bold { margin-top: 4px; }
+.bwf-preview-caption { margin: 0; padding: 8px 20px 12px; font-size: 12px; color: #646970; }
+@media (max-width: 782px) {
+    .bwf-preview { position: static; }
+}
+
+/* Font picker cards */
+.bwf-filters { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
+.bwf-filter { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid #c3c4c7; border-radius: 999px; background: #fff; color: #2c3338; font-size: 13px; line-height: 1.6; cursor: pointer; }
+.bwf-filter:hover { border-color: #8c8f94; }
+.bwf-filter:focus-visible { outline: 2px solid var(--bwf-accent); outline-offset: 1px; }
+.bwf-filter.is-active { background: var(--bwf-accent); border-color: var(--bwf-accent); color: #fff; }
+.bwf-filter-count { font-size: 11px; opacity: .75; }
+.bwf-font-card[hidden] { display: none; }
+.bwf-section-title { margin: 8px 0 4px; font-size: 1.3em; }
+.bwf-font-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 12px; margin: 12px 0 8px; }
+.bwf-font-card { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 12px 14px 12px; background: #fff; border: 1px solid #dcdcde; border-radius: 6px; cursor: pointer; transition: border-color .15s, box-shadow .15s; }
+.bwf-font-card:hover { border-color: #8c8f94; }
+.bwf-font-card.is-selected, .bwf-font-card:has(input:checked) { border-color: var(--bwf-accent); box-shadow: 0 0 0 1px var(--bwf-accent); }
+.bwf-font-card:focus-within { box-shadow: 0 0 0 2px var(--bwf-accent); }
+.bwf-font-card-head { display: flex; align-items: center; gap: 8px; }
+.bwf-font-card-head input[type="radio"] { margin: 0; }
+.bwf-font-name { font-weight: 600; color: #1d2327; }
+.bwf-font-tag { margin-left: auto; padding: 1px 8px; border-radius: 999px; background: #f0f0f1; color: #50575e; font-size: 11px; white-space: nowrap; }
+.bwf-font-sample { font-family: var(--bwf-font); font-size: 24px; line-height: 1.5; color: #1d2327; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 3em; }
+.bwf-font-meta { font-size: 12px; color: #646970; }
+.bwf-font-card-none { justify-content: flex-start; background: #fbfbfc; border-style: dashed; }
+
+/* Bangla text size */
+.bwf-size-setting { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.bwf-size-setting input[type="range"] { width: min(100%, 280px); }
+.bwf-size-setting output { min-width: 3.5em; font-weight: 600; }
+
+/* Advanced section */
+.bwf-advanced { margin-top: 8px; border-top: 1px solid #dcdcde; }
+.bwf-advanced summary { padding: 12px 0; font-size: 1.1em; font-weight: 600; cursor: pointer; }
+
+/* Sidebar */
+.bwf-more-plugins { margin: 0; }
+.bwf-more-plugins li { margin-bottom: 10px; }
+.bwf-credits { display: flex; gap: 12px; align-items: flex-start; }
+.bwf-credits p { margin: 0; overflow-wrap: anywhere; }
+.bwf-credits-avatar { text-decoration: none; flex: none; }
+.bwf-credits-avatar .dashicons { font-size: 48px; width: 48px; height: 48px; color: #8c8f94; }
+.bwf-font-credits { margin-top: 0; padding-top: 0; }
+.bwf-font-credits p { margin: 0; font-size: 12px; }

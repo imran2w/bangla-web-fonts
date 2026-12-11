@@ -1,0 +1,17 @@
+Ekushey Lohit
+License: SIL Open Font License
+
+Copyright / license notice embedded in the font (verbatim):
+
+Glyphs are taken from "Lohit Bengali" made by Automatic Control Equipments, Pune, INDIA & adapted to UNICODE by the contributors of www.ekushey.org
+
+TrueType hintings have been added by Alamigr Mohammed (alamgir99@gmail.com) and  Ershadul Haq (ershad@gmail.com) and distributed as Apona Lohit from http://www.apona-bd.com or http://www.joomla.org.bd
+
+This Font Software is licensed under the SIL Open Font License, Version 1.0.
+No modification of the license is permitted, only verbatim copy is allowed.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+SIL Open Font License text and FAQ: https://openfontlicense.org
+
+Converted from TrueType to WOFF2 for web use; glyphs and tables otherwise unchanged.

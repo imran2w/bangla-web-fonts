@@ -1,0 +1,9 @@
+/* Akaash (Version 0.85), GNU GPL v2 or later (see LICENSE.txt). Converted to WOFF2, otherwise unmodified. */
+
+@font-face {
+	font-family: 'Akaash';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('akaash.woff2') format('woff2');
+}

@@ -1,0 +1,18 @@
+Mukti Narrow
+License: GNU GPL
+
+Copyright / license notice embedded in the font (verbatim):
+
+GNU GPL © Mukta Bangla Font Project 2003 Free Software. For detail licence agreement see www.gnu.org/licences/gpl.txt
+
+License description embedded in the font (verbatim):
+
+GNU GPL © Mukta Bangla Font Project 2002-3. You are allowed to distribute or use this software in as many computer systems as you wish, with or without modifications provided you transfer these  rights with the software. You are also allowed to use this software in your GNU and/or commercial programs.
+This software is distributed in good faith that it will be useful to you but WITHOUT any warranty. 
+Full text of the GNU license is available at www.gnu.org.
+
+License URL: http://www.gnu.org/copyleft/gpl.htm
+
+Full GNU GPL text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+Converted from TrueType to WOFF2 for web use; glyphs and tables otherwise unchanged.

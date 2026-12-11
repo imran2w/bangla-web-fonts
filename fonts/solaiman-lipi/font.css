@@ -1,0 +1,10 @@
+/* SolaimanLipi 1.6.1 by Ekushey (ekushey.org), SIL Open Font License 1.0 (see LICENSE.txt). */
+
+@font-face {
+	font-family: 'SolaimanLipi';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('SolaimanLipi.woff2') format('woff2'),
+	     url('SolaimanLipi.woff') format('woff');
+}

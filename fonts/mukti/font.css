@@ -1,0 +1,9 @@
+/* Mukti (Version 1.99 January 26,2006), GNU GPL (with font exception) (see LICENSE.txt). Converted to WOFF2, otherwise unmodified. */
+
+@font-face {
+	font-family: 'Mukti';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('mukti.woff2') format('woff2');
+}

@@ -1,0 +1,9 @@
+/* BenSen (Version 1.00 July 4, 2005, initial release), GNU GPL v2 or later (see LICENSE.txt). Converted to WOFF2, otherwise unmodified. */
+
+@font-face {
+	font-family: 'BenSen';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('bensen.woff2') format('woff2');
+}

@@ -1,0 +1,21 @@
+Kalpurush
+License: SIL Open Font License 1.0
+
+Copyright / license notice embedded in the font (verbatim):
+
+Developer: Tanbin Islam Siyam
+Developed under 'Avro Font Development Project'.
+http://www.omicronlab.com
+
+This Font Software is licensed under the SIL Open Font License, Version 1.0. No modification of the license is permitted, only verbatim copy is allowed. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL
+Latin typefaces are from Gentium (http://scripts.sil.org/cms/scripts/page.php?item_id=Gentium). Gentium is a trademark of SIL International.
+
+License description embedded in the font (verbatim):
+
+This Font Software is licensed under the SIL Open Font License, Version 1.0. No modification of the license is permitted, only verbatim copy is allowed. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL
+
+License URL: http://scripts.sil.org/OFL
+
+SIL Open Font License text and FAQ: https://openfontlicense.org
+
+Converted from TrueType to WOFF2 for web use; glyphs and tables otherwise unchanged.

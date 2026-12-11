@@ -1,0 +1,9 @@
+/* BenSen Handwriting (Version 1.00 June 17, 2009, initial release), GNU GPL v2 or later (see LICENSE.txt). Converted to WOFF2, otherwise unmodified. */
+
+@font-face {
+	font-family: 'BenSen Handwriting';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('bensen-handwriting.woff2') format('woff2');
+}
